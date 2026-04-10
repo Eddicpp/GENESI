@@ -1,5 +1,7 @@
 # 🗡️ Protocollo SINTESI: Genesi
 
+![WhatsApp Image 2026-04-10 at 17 01 01](https://github.com/user-attachments/assets/5f293cb6-a536-4170-ad6a-e9096e5b77d9)
+
 > *Sviluppo di un Agente Autonomo basato su Reinforcement Learning per dominare Hollow Knight.*
 
 ## 🧠 Il Progetto
